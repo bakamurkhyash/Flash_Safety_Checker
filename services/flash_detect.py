@@ -83,6 +83,5 @@ def main():
 
     print(f"\n{len(events)} flash event(s) in {idx}/{total} frames -> {a.out}")
 
-
 if __name__ == "__main__":
     main()
